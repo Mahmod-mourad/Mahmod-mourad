@@ -1,7 +1,7 @@
 <h1 align="center">Mahmoud Mourad</h1>
 
 <h3 align="center">
-Full Stack Engineer · React · Next.js · Node.js · NestJS · TypeScript
+Mobile Engineer · React Native · TypeScript · Swift · SwiftUI
 </h3>
 
 <p align="center">
@@ -15,31 +15,36 @@ Full Stack Engineer · React · Next.js · Node.js · NestJS · TypeScript
   <a href="mailto:eng.mahmoudmurad@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Full%20Stack%20Roles-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20React%20Native%20and%20iOS%20Roles-black?style=for-the-badge" />
 </p>
 
 ---
 
-I build web and mobile products end to end in TypeScript, from the database schema to the screen. I've shipped booking, real estate, and logistics features: authentication and authorization, REST APIs, reservation and payment flows, admin dashboards, and the schemas underneath them.
+I build mobile apps in React Native and native iOS, and the Node.js backends behind them. At work I ship a React Native app on the App Store and Google Play. On my own time I build native iOS in Swift and SwiftUI.
 
 ## Now
 
-**Full Stack Engineer at Vibe Fusion UG** (remote, Germany). I work on [Linao](https://apps.apple.com/eg/app/linao/id6748551904), an event-booking app live on the [App Store](https://apps.apple.com/eg/app/linao/id6748551904) and [Google Play](https://play.google.com/store/apps/details?id=com.linao).
+**Full Stack Engineer at Vibe Fusion UG** (remote, Germany). I work on [Linao](https://apps.apple.com/app/id6748551904), an events app live on the [App Store](https://apps.apple.com/app/id6748551904) and [Google Play](https://play.google.com/store/apps/details?id=com.linao): offline mode, OTA updates, WebSockets, Firebase, payments, and app signing and releases. I also build the Node.js services behind it.
 
-## Projects
+## Mobile project
 
-### [Project Management System](https://github.com/Mahmod-mourad/Project-management-system) · [Live Demo](https://pms-web-lilac.vercel.app)
-Multi-tenant project management app. Next.js frontend, NestJS backend with auth, tenant, user, project, task, and notification modules. Supabase/PostgreSQL, Docker Compose, GitHub Actions, 151 Jest tests. Found and closed three chained tenant-authorization defects during a security pass.
+### [Moneta](https://github.com/Mahmod-mourad/Moneta-iOS) · native iOS, Swift 6 and SwiftUI
+A banking demo app with mock data. Feature-first Swift packages, a money-transfer state machine with idempotency keys, Face ID tied to the exact amount and recipient, and English and Arabic (RTL). 564 package tests plus UI journey, snapshot and accessibility-audit tests. There is a 36-second demo in the README. It is not on the App Store.
+
+## Web projects
+
+### [Project Management System](https://github.com/Mahmod-mourad/Project-management-system)
+Multi-tenant project management app. Next.js frontend, NestJS backend with role-based access and WebSocket notifications. Supabase/PostgreSQL, Docker Compose, GitHub Actions.
 
 ### [NexMart](https://github.com/Mahmod-mourad/e-commerce-platform-NexMart) · [Live Demo](https://nexmart-iota.vercel.app)
-E-commerce app in Next.js and TypeScript. Prisma/PostgreSQL, JWT and cookie auth, and Stripe payments settled by a signed webhook. 54 Jest tests. Stock is reserved inside the order transaction, so two customers racing for the last unit can't both win.
+E-commerce app in Next.js and TypeScript. Prisma/PostgreSQL, JWT and cookie auth, and Stripe payments settled by a signed webhook. Stock is reserved inside the order transaction, so two customers racing for the last unit can't both win.
 
 ### [Car Rental System](https://github.com/Mahmod-mourad/Car-Rental-System)
-Next.js frontend with a NestJS API. PostgreSQL/TypeORM, role-based auth, server-side pricing, double-booking protection, and Swagger API docs. 41 Jest tests.
+Next.js frontend with a NestJS API. PostgreSQL/TypeORM, role-based auth, server-side pricing, double-booking protection, and Swagger API docs.
 
 ## Stack
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS · **Backend:** Node.js, NestJS, Express, REST APIs · **Mobile:** React Native · **Data:** PostgreSQL, MongoDB, Supabase, Redis, Prisma, TypeORM · **Delivery:** Jest, React Testing Library, Docker, GitHub Actions
+**Mobile:** React Native, Expo, Swift, SwiftUI, Kotlin, Firebase · **Languages and web:** TypeScript, JavaScript, React, Next.js · **Backend:** Node.js, NestJS, REST APIs, WebSockets · **Data:** PostgreSQL, Supabase, MongoDB, Redis · **Delivery:** Jest, Swift Testing, XCUITest, Docker, GitHub Actions, Fastlane
 
 ---
 
