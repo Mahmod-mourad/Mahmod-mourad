@@ -20,16 +20,19 @@ Mobile Engineer · React Native · TypeScript · Swift · SwiftUI
 
 ---
 
-I build mobile apps in React Native and native iOS, and the Node.js backends behind them. At work I ship a React Native app on the App Store and Google Play. On my own time I build native iOS in Swift and SwiftUI.
+I build mobile apps in React Native, native iOS and native Android, and the Node.js backends behind them. At work I ship a React Native app on the App Store and Google Play. On my own time I build native iOS in Swift and SwiftUI.
 
 ## Now
 
 **Full Stack Engineer at Vibe Fusion UG** (remote, Germany). I work on [Linao](https://apps.apple.com/app/id6748551904), an events app live on the [App Store](https://apps.apple.com/app/id6748551904) and [Google Play](https://play.google.com/store/apps/details?id=com.linao): offline mode, OTA updates, WebSockets, Firebase, payments, and app signing and releases. I also build the Node.js services behind it.
 
-## Mobile project
+## Mobile projects
 
 ### [Moneta](https://github.com/Mahmod-mourad/Moneta-iOS) · native iOS, Swift 6 and SwiftUI
 A banking demo app with mock data. Feature-first Swift packages, a money-transfer state machine with idempotency keys, Face ID tied to the exact amount and recipient, and English and Arabic (RTL). 564 package tests plus UI journey, snapshot and accessibility-audit tests. There is a 36-second demo in the README. It is not on the App Store.
+
+### [Rafqio Projects](https://github.com/Mahmod-mourad/Project-management-system/tree/main/android) · native Android, Kotlin and Jetpack Compose
+A client for the project management API below. One Gradle module per feature, layer rules enforced by Konsist tests, offline copies in Room, screenshot tests, and CI with Detekt, ktlint and an R8 release build. Not on Google Play.
 
 ## Web projects
 
@@ -44,7 +47,7 @@ Next.js frontend with a NestJS API. PostgreSQL/TypeORM, role-based auth, server-
 
 ## Stack
 
-**Mobile:** React Native, Expo, Swift, SwiftUI, Kotlin, Firebase · **Languages and web:** TypeScript, JavaScript, React, Next.js · **Backend:** Node.js, NestJS, REST APIs, WebSockets · **Data:** PostgreSQL, Supabase, MongoDB, Redis · **Delivery:** Jest, Swift Testing, XCUITest, Docker, GitHub Actions, Fastlane
+**Mobile:** React Native, Expo, Swift, SwiftUI, Kotlin, Jetpack Compose, Firebase · **Languages and web:** TypeScript, JavaScript, React, Next.js · **Backend:** Node.js, NestJS, REST APIs, WebSockets · **Data:** PostgreSQL, Supabase, MongoDB, Redis · **Delivery:** Jest, Swift Testing, XCUITest, Docker, GitHub Actions, Fastlane
 
 ---
 
