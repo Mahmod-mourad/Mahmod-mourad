@@ -1,7 +1,7 @@
 <h1 align="center">Mahmoud Mourad</h1>
 
 <h3 align="center">
-Mobile Engineer · React Native · TypeScript · Swift · SwiftUI
+Mobile Developer · React Native · iOS (Swift, SwiftUI) · TypeScript
 </h3>
 
 <p align="center">
@@ -24,12 +24,15 @@ I build mobile apps in React Native, native iOS and native Android, and the Node
 
 ## Now
 
-**Full Stack Engineer at Vibe Fusion UG** (remote, Germany). I work on [Linao](https://apps.apple.com/app/id6748551904), an events app live on the [App Store](https://apps.apple.com/app/id6748551904) and [Google Play](https://play.google.com/store/apps/details?id=com.linao): offline mode, OTA updates, WebSockets, Firebase, payments, and app signing and releases. I also build the Node.js services behind it.
+**Full Stack Engineer at Vibe Fusion UG** (remote, Germany). I work on [Linao](https://apps.apple.com/app/id6748551904), an events app live on the [App Store](https://apps.apple.com/app/id6748551904) and [Google Play](https://play.google.com/store/apps/details?id=com.linao): offline mode, OTA updates, WebSockets, Firebase, push notifications, maps and Stripe payments. I am responsible for its iOS and Android releases. I also build the Node.js services behind it.
 
 ## Mobile projects
 
 ### [Moneta](https://github.com/Mahmod-mourad/Moneta-iOS) · native iOS, Swift 6 and SwiftUI
 A banking demo app with mock data. Feature-first Swift packages, a money-transfer state machine with idempotency keys, Face ID tied to the exact amount and recipient, and English and Arabic (RTL). 564 package tests plus UI journey, snapshot and accessibility-audit tests. There is a 36-second demo in the README. It is not on the App Store.
+
+### [Moneta React Native](https://github.com/Mahmod-mourad/Moneta-RN) · Expo and TypeScript (in progress)
+The same banking idea for iOS and Android: sign-in, app lock, balances and transactions, offline with SQLite, a native module in Swift and Kotlin, and 1,025 tests.
 
 ### [Rafqio Projects](https://github.com/Mahmod-mourad/Project-management-system/tree/main/android) · native Android, Kotlin and Jetpack Compose
 A client for the project management API below. One Gradle module per feature, layer rules enforced by Konsist tests, offline copies in Room, screenshot tests, and CI with Detekt, ktlint and an R8 release build. Not on Google Play.
